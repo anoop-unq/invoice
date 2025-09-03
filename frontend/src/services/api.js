@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = import.meta.REACT_APP_API_URL 
+const API_BASE_URL = 'https://invoice-xhxt.onrender.com/api'
 
 const api = axios.create({
     baseURL: API_BASE_URL,
